@@ -1,5 +1,7 @@
 # Pi Approximation Day
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/pi_approximation_day/).
+
 Since 2012, I celebrate Pi Approximation Day by approximating pi 
 with streetchalk.
 
